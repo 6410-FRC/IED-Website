@@ -5,11 +5,11 @@ nameEs: Ayuntamiento de Santa Cruz
 # dateEn: November 2026
 # dateEs: noviembre de 2026
 location: Morgan Hill, California
-bodyEn: The engineering class at Santa Cruz City Hall.
+bodyEn: Students attending the Nor Cal Carpenters Training Center in Morgan Hill gain exposure to the skilled trades, industry-standard tools, construction techniques, and apprenticeship opportunities. This field experience connects classroom learning to real-world applications while helping students explore potential career pathways in engineering, construction, and the skilled trades.
 bodyEs: La clase de ingeniería en el Ayuntamiento de Santa Cruz.
 photo:
-  src: /images/engineering-group-photo.jpg
-  alt: The engineering class in front of Santa Cruz City Hall
+  src: /images/MorganHill Pic.jpg
+  alt: Drilling Picture 
   altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
 upcoming: false
 order: 1

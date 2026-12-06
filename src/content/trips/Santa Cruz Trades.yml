@@ -1,15 +1,15 @@
 # Example field trip. Edit the name, date and description, or delete this file.
 # Each trip is one file in this folder; see the README for every field.
-nameEn: Santa Cruz City Halld
+nameEn: Santa Cruz Trades Day 
 nameEs: Ayuntamiento de Santa Cruz
 # dateEn: November 2026
 # dateEs: noviembre de 2026
 location: Santa Cruz, California
-bodyEn: The engineering class at Santa Cruz City Hall.
+bodyEn: Santa Cruz Trades Day provides students with hands-on learning experiences and opportunities to connect with industry professionals. Students explore a variety of skilled trades, discover apprenticeship and career pathways, and gain insight into the technical skills and training needed to succeed in the construction and engineering industries.
 bodyEs: La clase de ingeniería en el Ayuntamiento de Santa Cruz.
 photo:
-  src: /images/engineering-group-photo.jpg
-  alt: The engineering class in front of Santa Cruz City Hall
+  src: /images/Snta cruz Trades day.jpg
+  alt: Santa Cruz Trades Day 
   altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
 upcoming: false
-order: 1
+order: 2
