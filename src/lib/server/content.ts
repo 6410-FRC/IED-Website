@@ -47,20 +47,26 @@ export const getTrips = () => folder('trips', tripSchema).sort((a, b) => a.order
 /** Picture files a gallery folder can hold. HEIC (iPhone) photos are skipped: most browsers cannot show them. */
 const PHOTO = /\.(jpe?g|png|webp|gif|avif)$/i;
 const HEIC = /\.hei[cf]$/i;
-const GALLERY = 'static/gallery';
+/** Folders whose sub-folders become gallery albums, and the web address each is served from. */
+const ALBUM_ROOTS = [{ dir: 'static/gallery', url: '/gallery' }, { dir: 'static/images', url: '/images' }];
 const byName = new Intl.Collator('en', { numeric: true, sensitivity: 'base' }).compare;
 
 /**
- * Albums made from folders: every folder in static/gallery/ is an album named after the folder,
- * holding the pictures inside it in file-name order. An optional album.yml in the folder adds the
- * Spanish title, the album's place in the list, a date, and descriptions for particular photos.
+ * Albums made from folders: every folder inside static/gallery/ or static/images/ is an album named after
+ * the folder, holding the pictures inside it in file-name order. New folders show up on their own at the next
+ * build. An optional album.yml in the folder adds the Spanish title, the album's place in the list, a date, and
+ * descriptions for particular photos. Two folders with the same name (one in each place) make one album.
  */
 function getFolderAlbums() {
-	if (!existsSync(GALLERY)) return [];
-	return readdirSync(GALLERY)
-		.filter((name) => !name.startsWith('.') && statSync(join(GALLERY, name)).isDirectory())
-		.map((folder) => {
-			const dir = join(GALLERY, folder);
+	const folders = ALBUM_ROOTS.flatMap((root) =>
+		existsSync(root.dir)
+			? readdirSync(root.dir)
+					.filter((name) => !name.startsWith('.') && statSync(join(root.dir, name)).isDirectory())
+					.map((folder) => ({ folder, dir: join(root.dir, folder), url: `${root.url}/${folder}` }))
+			: []
+	);
+	const albums = folders
+		.map(({ folder, dir, url }) => {
 			const settingsFile = join(dir, 'album.yml');
 			let raw: unknown = null;
 			if (existsSync(settingsFile)) {
@@ -75,13 +81,22 @@ function getFolderAlbums() {
 			const photos = files.filter((f) => PHOTO.test(f)).map((file, i) => {
 				const described = settings.descriptions[file];
 				return {
-					src: `/gallery/${folder}/${file}`,
+					src: `${url}/${file}`,
 					alt: described?.alt ?? `${folder}, photo ${i + 1}`,
 					altEs: described?.altEs ?? `${titleEs ?? folder}, foto ${i + 1}`
 				};
 			});
 			return { title: folder, titleEs, date: settings.date ?? null, dateEs: settings.dateEs ?? null, photos, order: settings.order ?? null };
-		})
+		});
+	/* A folder of the same name in both places makes one album. */
+	const merged: typeof albums = [];
+	for (const album of albums) {
+		const same = merged.find((a) => a.title.toLowerCase() === album.title.toLowerCase());
+		if (!same) { merged.push(album); continue; }
+		same.photos.push(...album.photos);
+		same.titleEs ??= album.titleEs; same.date ??= album.date; same.dateEs ??= album.dateEs; same.order ??= album.order;
+	}
+	return merged
 		.sort((a, b) => (a.order ?? Infinity) - (b.order ?? Infinity) || byName(a.title, b.title))
 		.map(({ order: _order, ...album }) => album);
 }

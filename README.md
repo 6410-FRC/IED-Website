@@ -70,12 +70,12 @@ location: City, California
 bodyEn: One or two sentences about what students saw and did.
 bodyEs: Una o dos oraciones sobre lo que vieron e hicieron los estudiantes.
 photo:
-  src: /images/trips/trip.jpg
+  src: /images/trip.jpg
   alt: Students on the trip
 upcoming: false     # true lists it under "Upcoming trips" instead
 ```
 
-**Add photos to the gallery.** Every folder in `static/gallery/` is an album, named after the folder. Drop photos into a folder and they show in that album, in file-name order; the first photo is the album's cover. To start a new album, make a new folder. On GitHub: open the folder, then Add file → Upload files.
+**Add photos to the gallery.** Every folder inside `static/gallery/` or `static/images/` is a gallery album, named after the folder. Drop photos into a folder and they show in that album, in file-name order; the first photo is the album's cover. To start a new album, make a new folder; it appears on the Gallery page at the next build, with no other file to edit. On GitHub: open the folder, then Add file → Upload files.
 
 - Use JPG or PNG photos. iPhone HEIC photos are skipped because most browsers cannot show them; save them as JPG first.
 - Large photos (in `static/images/` too) are shrunk automatically when the site is built, so phone photos can be uploaded as they are. The originals in `static/` are not changed.
@@ -116,7 +116,7 @@ If the site moves to its own domain, change `SITE_URL` in `src/lib/site.ts`.
 
 - `src/content/` — all page text and lists
 - `static/` — pictures and other files served as they are
-- `static/gallery/` — gallery albums, one folder each
+- `static/gallery/` and folders inside `static/images/` — gallery albums, one folder each
 - `scripts/shrink-photos.js` — shrinks large photos after each build
 - `src/routes/` — the pages: `/en/…` and `/es/…`
 - `src/lib/components/` — page sections, header, footer

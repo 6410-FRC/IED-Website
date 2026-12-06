@@ -27,8 +27,8 @@ let saved = 0, count = 0;
 for (const folder of FOLDERS) {
 	for (const file of walk(join(SITE, folder))) {
 		const ext = extname(file).toLowerCase();
-		// album.yml only matters while building; it does not need to be on the website.
-		if (folder === 'gallery' && (ext === '.yml' || ext === '.heic' || ext === '.heif')) { unlinkSync(file); continue; }
+		// album.yml only matters while building, and HEIC photos cannot be shown; neither needs to be on the website.
+		if (ext === '.yml' || ext === '.heic' || ext === '.heif') { unlinkSync(file); continue; }
 		if (!['.jpg', '.jpeg', '.png', '.webp'].includes(ext)) continue;
 		const before = statSync(file).size;
 		const input = readFileSync(file);
