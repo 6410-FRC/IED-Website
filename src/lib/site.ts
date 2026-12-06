@@ -1,7 +1,7 @@
 /* Site address, routes and fixed interface strings. Page text lives in src/content/. */
 
-/** The public address of the site. Change this once the site has its real address. */
-export const SITE_URL = 'https://eahs-engineering.pages.dev';
+/** The public address of the site. Change this if the site moves to its own domain. */
+export const SITE_URL = 'https://eahsengineering.pages.dev';
 
 export const locales = ['en', 'es'] as const;
 export type Locale = (typeof locales)[number];

@@ -64,14 +64,23 @@ upcoming: false     # true lists it under "Upcoming trips" instead
 
 **Add a gallery album.** In `src/content/pages/en/gallery.yml`, fill in `albums:` (an example is in the comment above it). Albums are listed once and shown in both languages. The first four pictures also appear at the bottom of the Home page.
 
-## Build
+## Publish
+
+The site is at https://eahsengineering.pages.dev (Cloudflare Pages, free tier). The code is at https://github.com/6410-FRC/IED-Website.
 
 ```sh
 npm run check   # looks for mistakes
 npm run build   # builds the site into dist/
+git add -A && git commit -m "Describe the change" && git push
 ```
 
-The site is not published anywhere yet. `SITE_URL` in `src/lib/site.ts` is a stand-in; set it to the real address once the site has one.
+Pushing to the `main` branch on GitHub rebuilds and publishes the site automatically (`.github/workflows/deploy.yml`) once the `CLOUDFLARE_API_TOKEN` secret has been added to the repository's settings. Until then, publish from this computer after building:
+
+```sh
+npx wrangler@4 pages deploy dist --project-name eahsengineering --branch main
+```
+
+If the site moves to its own domain, change `SITE_URL` in `src/lib/site.ts`.
 
 ## Where things are
 

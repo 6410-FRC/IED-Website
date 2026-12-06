@@ -1,0 +1,31 @@
+# Rebuilds and publishes the site whenever a change is pushed to the main branch.
+#   main -> https://eahsengineering.pages.dev
+# Publishing needs the CLOUDFLARE_API_TOKEN secret in this repository's settings.
+# Until it is added, the check and build still run and the publish step is skipped.
+name: Deploy website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: deploy-${{ github.ref_name }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+      - if: env.CLOUDFLARE_API_TOKEN != ''
+        run: npx wrangler@4 pages deploy dist --project-name eahsengineering --branch "${{ github.ref_name }}"
