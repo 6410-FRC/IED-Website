@@ -2,8 +2,12 @@
 number: 4
 nameEn: "Making Things Move"
 nameEs: "Hacer que las cosas se muevan"
+# Under the title at the top of this unit's page.
 lineEn: "Mechanisms, forces, circuits and motors."
 lineEs: "Mecanismos, fuerzas, circuitos y motores."
+# On this unit's card on the home page.
+cardEn: "Mechanisms, forces, circuits and motors."
+cardEs: "Mecanismos, fuerzas, circuitos y motores."
 overviewEn:
   - "Unit 4 focuses on familiarizing students with basic engineering knowledge related to simple mechanical and electrical systems and the use of mathematical models to represent design ideas and to inform design decisions. Students apply their new knowledge in the design of an electromechanical solution. Students also learn advanced CAD skills to support the design, documentation, and communication of engineering solutions."
 overviewEs:

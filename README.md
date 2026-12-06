@@ -44,6 +44,8 @@ For a logo, add `fit: contain` under the photo so the whole picture shows instea
 
 Every unit, every topic inside a unit, the Home page sections and each field trip can have a `photo`.
 
+**Change a unit's short line.** Each unit file has two: `lineEn`/`lineEs` show under the title at the top of the unit's page, and `cardEn`/`cardEs` show on the unit's card on the home page. They are separate, so changing one does not change the other.
+
 **Change a topic or subtopic.** Open the unit's file in `src/content/units/`. Each topic has a `number`, a title and a one-line summary in both languages, and a list of `subtopics`.
 
 **Add a student project.** In the unit's file, fill in `projects:` (an example is in the comment above it). The "Student projects" section appears on that unit's page once there is at least one.

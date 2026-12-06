@@ -9,7 +9,7 @@ export const load = ({ params }) => {
 	const c = getPage('home', locale);
 	return {
 		c,
-		units: getUnits().map(({ number, nameEn, nameEs, lineEn, lineEs, photo }) => ({ number, nameEn, nameEs, lineEn, lineEs, photo })),
+		units: getUnits().map(({ number, nameEn, nameEs, cardEn, cardEs, photo }) => ({ number, nameEn, nameEs, cardEn, cardEs, photo })),
 		meta: { title: c.title, description: c.description }
 	};
 };

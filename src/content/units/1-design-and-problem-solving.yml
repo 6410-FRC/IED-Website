@@ -2,8 +2,12 @@
 number: 1
 nameEn: "Design and Problem Solving"
 nameEs: "Diseño y resolución de problemas"
+# Under the title at the top of this unit's page.
 lineEn: "The engineering design process, sketching, CAD and statistics."
 lineEs: "El proceso de diseño de ingeniería, bocetos, CAD y estadística."
+# On this unit's card on the home page.
+cardEn: "The engineering design process, sketching, CAD and statistics."
+cardEs: "El proceso de diseño de ingeniería, bocetos, CAD y estadística."
 overviewEn:
   - Unit 1 provides an overview of the engineering design process and helps students develop an understanding of the purpose and practice of modeling in engineering communication. Students are introduced to modeling methods and practice modeling skills important to the design of mechanical systems including technical sketching, 3D solid modeling and technical drawing using computer-aided design (CAD), statistical analysis, and prototyping. Emphasis is placed on building CAD skills applied throughout the course. In addition, students learn statistical techniques to evaluate design solutions and apply statistics to inform the design of a game.
 overviewEs:

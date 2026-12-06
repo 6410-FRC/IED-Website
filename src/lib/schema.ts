@@ -58,7 +58,10 @@ export type PageContent<P extends ContentPage> = z.infer<(typeof pageSchemas)[P]
 export const unitSchema = z.object({
 	number: z.number().int().min(1).max(4),
 	nameEn: z.string().min(1), nameEs: opt,
+	/** Shown under the title at the top of the unit's own page. */
 	lineEn: z.string(), lineEs: opt,
+	/** Shown on the unit's card in the Units section of the home page. Separate from lineEn/lineEs. */
+	cardEn: z.string(), cardEs: opt,
 	overviewEn: strings, overviewEs: strings.nullish(),
 	photo: imageSchema,
 	topics: z.array(z.object({

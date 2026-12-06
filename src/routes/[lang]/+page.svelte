@@ -49,7 +49,7 @@
 					<div class="card-body">
 						<span class="card-num">{t.nav[unitKey(unit.number)]}</span>
 						<h3>{pick(locale, unit.nameEn, unit.nameEs)}</h3>
-						<p>{pick(locale, unit.lineEn, unit.lineEs)}</p>
+						<p>{pick(locale, unit.cardEn, unit.cardEs)}</p>
 					</div>
 				</a>
 			{/each}
