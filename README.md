@@ -40,7 +40,16 @@ photo:
   altEs: Estudiantes dibujando un diseño en sus cuadernos de ingeniería
 ```
 
-For a logo, add `fit: contain` under the photo so the whole picture shows instead of being cropped to fill its box.
+**Shrink to fit.** Photos are cropped to fill their box. For a photo that loses something important that way (a tall photo in a wide box, for example), add `fit: shrink` under it. The whole photo then shows, shrunk to fit, with a blurred copy of the same photo filling the empty sides. Delete the line to go back to cropping.
+
+```yaml
+photo:
+  src: /images/trades-day.jpg
+  alt: Students at Santa Cruz Trades Day
+  fit: shrink
+```
+
+For a logo, use `fit: contain` instead: the whole logo shows on a plain white panel.
 
 Every unit, every topic inside a unit, the Home page sections and each field trip can have a `photo`.
 
