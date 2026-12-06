@@ -24,6 +24,3 @@ trips:
   body: Salidas de la clase para ver la ingeniería fuera del salón.
   actionLabel: Ver excursiones
   photo:
-gallery:
-  title: Galería
-  actionLabel: Todas las fotos
