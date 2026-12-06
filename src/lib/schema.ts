@@ -79,6 +79,19 @@ export const unitSchema = z.object({
 });
 export type Unit = z.infer<typeof unitSchema>;
 
+/**
+ * Optional album.yml inside a gallery folder (static/gallery/<album>/album.yml).
+ * Every field is optional: the folder name is the album title and photos sort by file name.
+ */
+export const albumFolderSchema = z.object({
+	titleEs: opt,
+	/** Lower numbers come first; albums without a number come after, in alphabetical order. */
+	order: z.number().int().nullish(),
+	date: opt, dateEs: opt,
+	/** Descriptions for particular photos, by file name. Photos not listed get "<album>, photo <n>". */
+	descriptions: z.record(z.string(), z.object({ alt: z.string().min(1), altEs: opt })).nullish().transform((v) => v ?? {})
+}).nullish().transform((v) => v ?? { titleEs: null, order: null, date: null, dateEs: null, descriptions: {} });
+
 export const tripSchema = z.object({
 	nameEn: z.string().min(1), nameEs: opt,
 	/** Shown exactly as typed, e.g. "March 2027". */
