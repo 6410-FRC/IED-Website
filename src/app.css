@@ -329,6 +329,9 @@ html:has(.lightbox[open]) { overflow: hidden; }
 .media-contain { object-fit: contain; padding: clamp(1rem, 3vw, 2.5rem); background: var(--white); }
 /* The picture's box takes the picture's own shape (About section on the home page). */
 img.media-natural, .media-natural img.media { aspect-ratio: auto; height: auto; }
+/* Field trip photos keep their own shape (tall or wide), so nothing is cropped; tall ones are capped in height and centered. */
+button.trip-photo { width: fit-content; max-width: 100%; justify-self: center; background: none; }
+img.media.trip-photo, .trip-photo img.media { aspect-ratio: auto; width: auto; max-width: 100%; height: auto; max-height: min(80vh, 40rem); }
 .hero-photo .media-button { border-radius: 0; }
 .hero-photo .media-button .media { display: block; }
 a.card .media { transition: transform 450ms cubic-bezier(.2, .7, .2, 1); }

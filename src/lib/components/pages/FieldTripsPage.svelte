@@ -30,7 +30,7 @@
 							{#if meta(trip)}<p class="trip-meta">{meta(trip)}</p>{/if}
 							<p>{p(trip.bodyEn, trip.bodyEs)}</p>
 						</div>
-						<Media photo={trip.photo} label={t.photoSoon} ratio="4 / 3" tone={i % 2 === 1 ? 'navy' : 'gray'} title={p(trip.nameEn, trip.nameEs)} />
+						<Media photo={trip.photo} label={t.photoSoon} ratio="4 / 3" tone={i % 2 === 1 ? 'navy' : 'gray'} title={p(trip.nameEn, trip.nameEs)} class="trip-photo" />
 					</div>
 				{/each}
 			</div>
