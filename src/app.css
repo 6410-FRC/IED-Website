@@ -136,6 +136,8 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .hero { padding-block: clamp(calc(2 * var(--u)), 4vw, calc(3 * var(--u))) clamp(calc(2.5 * var(--u)), 5vw, calc(4 * var(--u))); text-align: center; }
 .hero-title { padding-bottom: clamp(calc(1.5 * var(--u)), 3vw, calc(2.25 * var(--u))); }
 .hero-photo .media { border-radius: 0; aspect-ratio: auto; height: clamp(16rem, 42vw, 70vh); }
+/* A real picture spans the full width of the screen and keeps its own shape, so nothing is cropped. */
+.hero-photo img.media { width: 100%; height: auto; }
 .hero-caption { padding-top: clamp(calc(1.5 * var(--u)), 3vw, calc(2.25 * var(--u))); }
 .hero-caption .button-row { justify-content: center; }
 .hero .kicker { font-size: calc(.9 * var(--u)); }
