@@ -340,4 +340,6 @@ a.card:hover .media { transform: scale(1.04); }
 .album-meta { display: block; color: var(--slate); font-size: .9rem; }
 .category-empty { padding: 2.5rem 1rem; border: 1px dashed var(--line-strong); border-radius: var(--radius); color: var(--slate); text-align: center; }
 .album-empty { grid-column: 1 / -1; }
+.album-soon { cursor: default; }
+.cover-picture .media { height: 100%; border-radius: 0; }
 .course-nav-plain { margin-top: 0; padding-top: 0; border-top: 0; }

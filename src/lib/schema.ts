@@ -47,7 +47,8 @@ export const pageSchemas = {
 		title: z.string().min(1), intro: z.string(),
 		albums: z.array(z.object({
 			title: z.string().min(1), titleEs: opt, date: opt, dateEs: opt,
-			photos: z.array(z.object({ src: z.string().min(1), alt: z.string().min(1), altEs: opt })).min(1)
+			/** An album with no photos yet shows as a "Photo coming soon" stack. */
+			photos: z.array(z.object({ src: z.string().min(1), alt: z.string().min(1), altEs: opt })).nullish().transform((v) => v ?? [])
 		})).nullish().transform((v) => v ?? [])
 	})
 };
