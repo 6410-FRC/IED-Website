@@ -33,7 +33,7 @@ export type Settings = z.infer<typeof settingsSchema>;
 export const pageSchemas = {
 	home: z.object({
 		title: z.string().min(1), description: z.string(),
-		hero: z.object({ kicker: z.string(), tagline: z.string(), lead: z.string(), unitsLabel: z.string(), galleryLabel: z.string(), photo: imageSchema }),
+		hero: z.object({ kicker: z.string(), tagline: z.string(), lead: z.string(), photo: imageSchema }),
 		about: z.object({ title: z.string(), body: strings, photo: imageSchema }),
 		units: z.object({ title: z.string(), intro: z.string() }),
 		trips: z.object({ title: z.string(), body: z.string(), actionLabel: z.string(), photo: imageSchema }),
