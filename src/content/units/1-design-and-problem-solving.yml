@@ -5,14 +5,14 @@ nameEs: "Diseño y resolución de problemas"
 lineEn: "The engineering design process, sketching, CAD and statistics."
 lineEs: "El proceso de diseño de ingeniería, bocetos, CAD y estadística."
 overviewEn:
-  - "Students learn the engineering design process and how engineers use models to communicate ideas."
-  - "They practice technical sketching, 3D solid modeling and technical drawing in CAD, statistical analysis and prototyping. The CAD skills built here are used for the rest of the course."
+  - Unit 1 provides an overview of the engineering design process and helps students develop an understanding of the purpose and practice of modeling in engineering communication. Students are introduced to modeling methods and practice modeling skills important to the design of mechanical systems including technical sketching, 3D solid modeling and technical drawing using computer-aided design (CAD), statistical analysis, and prototyping. Emphasis is placed on building CAD skills applied throughout the course. In addition, students learn statistical techniques to evaluate design solutions and apply statistics to inform the design of a game.
 overviewEs:
   - "Los estudiantes aprenden el proceso de diseño de ingeniería y cómo los ingenieros usan modelos para comunicar ideas."
   - "Practican bocetos técnicos, modelado sólido 3D y dibujo técnico en CAD, análisis estadístico y prototipos. Las habilidades de CAD de esta unidad se usan en el resto del curso."
 photo:
-  # src: /images/unit-1.jpg
-  # alt: A few words describing the picture
+   src: /images/pltw-design-process_orig.jpg
+   alt: Design Process Flowchart
+  
 topics:
   - number: "1.1"
     titleEn: "Design Basics"

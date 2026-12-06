@@ -5,8 +5,7 @@ nameEs: "Diseño de ensambles"
 lineEn: "Designing products made of many parts."
 lineEs: "Diseño de productos formados por muchas piezas."
 overviewEn:
-  - "Students design systems of components. They reverse engineer products, learn how parts are joined and made to fit, and choose materials."
-  - "They also look at ways to make a product easier and cheaper to manufacture, and build and document CAD assemblies using two methods."
+  - "Unit 2 emphasizes the design of systems of components. Students are introduced to the concept of reverse engineering and how to investigate and document the design of multicomponent systems. Students learn various techniques used to connect components in a system, how systems are designed to allow desired interaction between components, and how to identify and select the materials from which products are made. They are also introduced to methods to improve the manufacturability of a product and reduce production costs. Students learn to apply two methods to create 3D assembly models in CAD and apply those techniques to design and document assemblies"
 overviewEs:
   - "Los estudiantes diseñan sistemas de componentes. Aplican ingeniería inversa a productos, aprenden cómo se unen y ajustan las piezas y eligen materiales."
   - "También estudian cómo hacer que un producto sea más fácil y barato de fabricar, y construyen y documentan ensambles en CAD con dos métodos."
