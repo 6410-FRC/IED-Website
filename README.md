@@ -40,6 +40,8 @@ photo:
   altEs: Estudiantes dibujando un diseño en sus cuadernos de ingeniería
 ```
 
+For a logo, add `fit: contain` under the photo so the whole picture shows instead of being cropped to fill its box.
+
 Every unit, every topic inside a unit, the Home page sections and each field trip can have a `photo`.
 
 **Change a topic or subtopic.** Open the unit's file in `src/content/units/`. Each topic has a `number`, a title and a one-line summary in both languages, and a list of `subtopics`.

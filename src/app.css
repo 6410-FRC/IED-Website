@@ -327,6 +327,8 @@ html:has(.lightbox[open]) { overflow: hidden; }
 
 /* Unit pages, gallery and small pieces ---- */
 .band-gray .unit p { color: var(--slate); }
+/* `fit: contain` on a photo (logos): the whole picture shows on white, nothing cropped. */
+.media-contain { object-fit: contain; padding: clamp(1rem, 3vw, 2.5rem); background: var(--white); }
 .hero-photo .media-button { border-radius: 0; }
 .hero-photo .media-button .media { display: block; }
 a.card .media { transition: transform 450ms cubic-bezier(.2, .7, .2, 1); }

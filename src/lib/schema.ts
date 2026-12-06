@@ -12,7 +12,9 @@ const order = z.number().int().default(100);
 export const imageSchema = z
 	.object({ src: opt, alt: z.string().max(160).nullish(), altEs: z.string().max(160).nullish(), caption: z.string().max(240).nullish(), credit: z.string().max(120).nullish(),
 		/** `expand: false` stops the picture opening full-screen. */
-		expand: z.boolean().nullish() })
+		expand: z.boolean().nullish(),
+		/** `fit: contain` shows the whole picture inside its box instead of cropping it to fill (for logos). */
+		fit: z.enum(['cover', 'contain']).nullish() })
 	.nullish()
 	.superRefine((v, ctx) => {
 		if (v?.src && !v.alt?.trim()) ctx.addIssue({ code: 'custom', path: ['alt'], message: 'Add "alt": a few words describing the picture.' });
