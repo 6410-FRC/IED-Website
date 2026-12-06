@@ -1,15 +1,15 @@
 # Example field trip. Edit the name, date and description, or delete this file.
 # Each trip is one file in this folder; see the README for every field.
-nameEn: Santa Cruz City Hall
+nameEn: Taylor Farms & Farm Wise
 nameEs: Ayuntamiento de Santa Cruz
 # dateEn: November 2026
 # dateEs: noviembre de 2026
-location: Santa Cruz, California
-bodyEn: The engineering class at Santa Cruz City Hall.
+location: Salinas, California
+bodyEn: Students explore the intersection of agriculture, engineering, and technology through tours of Taylor Farms and FarmWise. They gain insight into agricultural innovation, automation, and real-world engineering applications. Through a hands-on wind-up car activity, students apply engineering concepts such as energy transfer, mechanical motion, and the design process while strengthening their problem-solving and critical-thinking skills.
 bodyEs: La clase de ingeniería en el Ayuntamiento de Santa Cruz.
 photo:
-  src: /images/engineering-group-photo.jpg
-  alt: The engineering class in front of Santa Cruz City Hall
+  src: /images/Taylor Farms Team Pic.jpg
+  alt: Taylor Farms Team Pic
   altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
 upcoming: false
 order: 3
