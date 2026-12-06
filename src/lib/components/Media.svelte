@@ -20,6 +20,17 @@
 	const viewPhoto = $derived(ui[isLocale(lang) ? lang : 'en'].viewPhoto);
 </script>
 
+{#snippet image_(image: NonNullable<Image>, alt: string, extra: string)}
+	{#if image.fit === 'shrink'}
+		<!-- Shrink to fit (fit: shrink): the whole picture, uncropped, over a blurred copy of itself that fills the rest of the box. -->
+		<span class={['media', 'media-shrink', extra]} style:--ratio={ratio} style:--shrink-src={`url("${encodeURI(image.src ?? '')}")`}>
+			<img src={image.src} {alt} loading="lazy" decoding="async" />
+		</span>
+	{:else}
+		<img class={['media', extra, { 'media-contain': image.fit === 'contain' }]} src={image.src} {alt} loading="lazy" decoding="async" style:--ratio={ratio} />
+	{/if}
+{/snippet}
+
 {#snippet picture(image: NonNullable<Image>, extra: string)}
 	{@const alt = (lang === 'es' ? image.altEs?.trim() || image.alt : image.alt) ?? ''}
 	{#if canExpand}
@@ -28,13 +39,13 @@
 			data-zoom={image.src} data-alt={alt} data-title={title ?? image.caption ?? ''} data-text={text ?? ''}
 			onclick={(event) => openPicture(event.currentTarget)}
 		>
-			<img class={['media', { 'media-contain': image.fit === 'contain' }]} src={image.src} {alt} loading="lazy" decoding="async" style:--ratio={ratio} />
+			{@render image_(image, alt, '')}
 			<span class="media-zoom" aria-hidden="true">
 				<svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" /></svg>
 			</span>
 		</button>
 	{:else}
-		<img class={['media', extra, { 'media-contain': image.fit === 'contain' }]} src={image.src} {alt} loading="lazy" decoding="async" style:--ratio={ratio} />
+		{@render image_(image, alt, extra)}
 	{/if}
 {/snippet}
 
