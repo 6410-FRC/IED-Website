@@ -1,0 +1,15 @@
+# Example field trip. Edit the name, date and description, or delete this file.
+# Each trip is one file in this folder; see the README for every field.
+nameEn: Santa Cruz City Hall
+nameEs: Ayuntamiento de Santa Cruz
+# dateEn: November 2026
+# dateEs: noviembre de 2026
+location: Santa Cruz, California
+bodyEn: The engineering class at Santa Cruz City Hall.
+bodyEs: La clase de ingeniería en el Ayuntamiento de Santa Cruz.
+photo:
+  src: /images/engineering-group-photo.jpg
+  alt: The engineering class in front of Santa Cruz City Hall
+  altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
+upcoming: false
+order: 1

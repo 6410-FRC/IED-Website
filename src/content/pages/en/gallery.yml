@@ -24,3 +24,6 @@ albums:
   - title: Field Trips
     titleEs: Excursiones
     photos:
+      - src: /images/engineering-group-photo.jpg
+        alt: The engineering class in front of Santa Cruz City Hall
+        altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
