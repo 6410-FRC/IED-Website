@@ -10,8 +10,8 @@ overviewEs:
   - "Los estudiantes diseñan sistemas de componentes. Aplican ingeniería inversa a productos, aprenden cómo se unen y ajustan las piezas y eligen materiales."
   - "También estudian cómo hacer que un producto sea más fácil y barato de fabricar, y construyen y documentan ensambles en CAD con dos métodos."
 photo:
-  # src: /images/unit-2.jpg
-  # alt: A few words describing the picture
+   src: /images/Selfie Assembly.png
+   alt: Selfie Assembly 
 topics:
   - number: "2.1"
     titleEn: "Put It Together"
