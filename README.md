@@ -75,7 +75,24 @@ photo:
 upcoming: false     # true lists it under "Upcoming trips" instead
 ```
 
-**Add a gallery album.** In `src/content/pages/en/gallery.yml`, fill in `albums:` (an example is in the comment above it). Albums are listed once and shown in both languages.
+**Add photos to the gallery.** Every folder in `static/gallery/` is an album, named after the folder. Drop photos into a folder and they show in that album, in file-name order; the first photo is the album's cover. To start a new album, make a new folder. On GitHub: open the folder, then Add file → Upload files.
+
+- Use JPG or PNG photos. iPhone HEIC photos are skipped because most browsers cannot show them; save them as JPG first.
+- Large photos (in `static/images/` too) are shrunk automatically when the site is built, so phone photos can be uploaded as they are. The originals in `static/` are not changed.
+- Each folder can have an optional `album.yml`:
+
+```yaml
+titleEs: Excursiones   # the album's name on the Spanish page (otherwise the folder name)
+order: 5               # its place in the list; albums without a number come last, alphabetically
+date: October 2026     # optional, shown under the album name
+dateEs: octubre de 2026
+descriptions:          # optional descriptions for particular photos, by file name
+  "trades-day.jpg":
+    alt: Students at Santa Cruz Trades Day
+    altEs: Estudiantes en el Día de los Oficios de Santa Cruz
+```
+
+Photos without a description are described as "Album name, photo 3" for screen readers. An album folder with no photos yet shows as a "Photo coming soon" stack.
 
 ## Publish
 
@@ -99,6 +116,8 @@ If the site moves to its own domain, change `SITE_URL` in `src/lib/site.ts`.
 
 - `src/content/` — all page text and lists
 - `static/` — pictures and other files served as they are
+- `static/gallery/` — gallery albums, one folder each
+- `scripts/shrink-photos.js` — shrinks large photos after each build
 - `src/routes/` — the pages: `/en/…` and `/es/…`
 - `src/lib/components/` — page sections, header, footer
 - `src/lib/schema.ts` — what each content file must contain

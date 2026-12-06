@@ -1,29 +1,15 @@
 title: Gallery
 intro: " "
 
-# Albums are listed here once and shown in both languages. Put pictures in static/images/.
-# An album with no photos yet shows as a "Photo coming soon" stack.
-# To add photos to an album, list them under it like this:
+# Gallery albums come from folders: every folder in static/gallery/ is an album named after the folder,
+# and every photo dropped into it shows in that album (see the README).
+#
+# Albums can also be listed here by hand, with a description for each photo. An album listed here with
+# the same title as a folder adds its photos to that album.
+#   - title: Robot Night
+#     titleEs: Noche de robots
 #     photos:
-#       - src: /images/unit-1/carnival-game.jpg
-#         alt: Students testing their carnival game
-#         altEs: Estudiantes probando su juego de feria
+#       - src: /images/robot-night.jpg
+#         alt: Students testing their robot
+#         altEs: Estudiantes probando su robot
 albums:
-  - title: Unit 1
-    titleEs: Unidad 1
-    photos:
-  - title: Unit 2
-    titleEs: Unidad 2
-    photos:
-  - title: Unit 3
-    titleEs: Unidad 3
-    photos:
-  - title: Unit 4
-    titleEs: Unidad 4
-    photos:
-  - title: Field Trips
-    titleEs: Excursiones
-    photos:
-      - src: /images/engineering-group-photo.jpg
-        alt: The engineering class in front of Santa Cruz City Hall
-        altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
