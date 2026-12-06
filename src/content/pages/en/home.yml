@@ -25,3 +25,5 @@ trips:
   body: Engineering skills extend beyond the classroom and lab. Work-based learning and field experiences inspire students, deepen their understanding of engineering, and expose them to real-world applications and career opportunities.
   actionLabel: See field trips
   photo:
+    src: /images/Field trips Main pic.jpg
+    alt: Field Trips Landing Pic 
