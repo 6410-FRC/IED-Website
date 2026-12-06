@@ -10,6 +10,8 @@ bodyEs: La clase de ingeniería en el Ayuntamiento de Santa Cruz.
 photo:
   src: /images/Snta cruz Trades day.jpg
   alt: Santa Cruz Trades Day 
+  # Shrink to fit: shows the whole photo instead of cropping it. Delete this line to turn it off.
+  fit: shrink
   altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
 upcoming: false
 order: 2
