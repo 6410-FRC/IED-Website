@@ -21,18 +21,32 @@
 	<div class="container">
 		<div class="album-grid">
 			{#each view.albums as album (album.title)}
-				<button class="album" type="button" onclick={() => openAlbum(album)} aria-label={`${albumTitle(album)} — ${album.photos.length} ${t.photos}`}>
-					<span class="stack" class:single={album.photos.length === 1}>
-						<span class="cover">
-							<span class="cover-picture">
-								<img src={album.photos[0]!.src} alt={photoAlt(album.photos[0]!)} loading="lazy" decoding="async" />
-								<span class="photo-count">{album.photos.length} {t.photos}</span>
+				{@const first = album.photos[0]}
+				{#if first}
+					<button class="album" type="button" onclick={() => openAlbum(album)} aria-label={`${albumTitle(album)} — ${album.photos.length} ${t.photos}`}>
+						<span class="stack" class:single={album.photos.length === 1}>
+							<span class="cover">
+								<span class="cover-picture">
+									<img src={first.src} alt={photoAlt(first)} loading="lazy" decoding="async" />
+									<span class="photo-count">{album.photos.length} {t.photos}</span>
+								</span>
 							</span>
 						</span>
-					</span>
-					<span class="album-name">{albumTitle(album)}</span>
-					{#if album.date}<span class="album-meta">{pick(locale, album.date, album.dateEs)}</span>{/if}
-				</button>
+						<span class="album-name">{albumTitle(album)}</span>
+						{#if album.date}<span class="album-meta">{pick(locale, album.date, album.dateEs)}</span>{/if}
+					</button>
+				{:else}
+					<!-- No photos yet: same stack, with a "coming soon" cover, and nothing to open. -->
+					<div class="album album-soon">
+						<span class="stack">
+							<span class="cover">
+								<span class="cover-picture"><span class="media media-gray" role="img" aria-label={t.photoSoon}><span>{t.photoSoon}</span></span></span>
+							</span>
+						</span>
+						<span class="album-name">{albumTitle(album)}</span>
+						{#if album.date}<span class="album-meta">{pick(locale, album.date, album.dateEs)}</span>{/if}
+					</div>
+				{/if}
 			{:else}
 				<p class="category-empty album-empty">{t.photosSoon}</p>
 			{/each}

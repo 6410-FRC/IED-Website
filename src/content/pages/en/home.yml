@@ -4,8 +4,6 @@ hero:
   kicker: Everett Alvarez High School
   tagline: Introduction to Engineering Design at Everett Alvarez High School
   lead: Students learn and apply the engineering design process to solve real-world problems. They sketch ideas in their engineering notebooks, create digital models using computer-aided design (CAD), and 3D print prototypes. Through testing, iteration, and refinement, students improve their designs while working both independently and collaboratively in teams.
-  unitsLabel: See the units
-  galleryLabel: Gallery
   photo:
     src: /images/engineering-group-photo.jpg
     alt: The engineering class in front of Santa Cruz City Hall

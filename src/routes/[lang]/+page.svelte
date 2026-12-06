@@ -9,7 +9,7 @@
 	const brand = $derived(splitName(pick(locale, settings.programName, settings.programNameEs)));
 </script>
 
-<!-- Hero: title, a picture across the whole screen, then the summary and buttons -->
+<!-- Hero: title, a picture across the whole screen, then the summary -->
 <section class="hero" aria-labelledby="hero-title">
 	<div class="container hero-title">
 		<p class="kicker">{c.hero.kicker}</p>
@@ -21,10 +21,6 @@
 	<div class="container hero-caption">
 		<p class="hero-tagline">{c.hero.tagline}</p>
 		<p class="hero-lead">{c.hero.lead}</p>
-		<div class="button-row">
-			<a class="button button-gold" href="#units">{c.hero.unitsLabel}</a>
-			<a class="button button-outline" href={routeFor(locale, 'gallery')}>{c.hero.galleryLabel}</a>
-		</div>
 	</div>
 </section>
 

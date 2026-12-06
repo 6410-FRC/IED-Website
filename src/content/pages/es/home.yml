@@ -4,8 +4,6 @@ hero:
   kicker: Everett Alvarez High School
   tagline: Introducción al Diseño de Ingeniería en Everett Alvarez High School.
   lead: Los estudiantes aprenden el proceso de diseño de ingeniería y lo usan para resolver problemas reales. Hacen bocetos en sus cuadernos de ingeniería, aprenden a modelar con CAD, imprimen prototipos en 3D, los prueban y los mejoran, trabajando de forma independiente y en equipo.
-  unitsLabel: Ver las unidades
-  galleryLabel: Galería
   photo:
     src: /images/engineering-group-photo.jpg
     alt: La clase de ingeniería frente al Ayuntamiento de Santa Cruz

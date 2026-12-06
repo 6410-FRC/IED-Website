@@ -2,11 +2,25 @@ title: Gallery
 intro: " "
 
 # Albums are listed here once and shown in both languages. Put pictures in static/images/.
-# albums:
-#   - title: Unit 1
-#     titleEs: Unidad 1
+# An album with no photos yet shows as a "Photo coming soon" stack.
+# To add photos to an album, list them under it like this:
 #     photos:
 #       - src: /images/unit-1/carnival-game.jpg
 #         alt: Students testing their carnival game
 #         altEs: Estudiantes probando su juego de feria
 albums:
+  - title: Unit 1
+    titleEs: Unidad 1
+    photos:
+  - title: Unit 2
+    titleEs: Unidad 2
+    photos:
+  - title: Unit 3
+    titleEs: Unidad 3
+    photos:
+  - title: Unit 4
+    titleEs: Unidad 4
+    photos:
+  - title: Field Trips
+    titleEs: Excursiones
+    photos:

@@ -139,7 +139,6 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 /* A real picture spans the full width of the screen and keeps its own shape, so nothing is cropped. */
 .hero-photo img.media { width: 100%; height: auto; }
 .hero-caption { padding-top: clamp(calc(1.5 * var(--u)), 3vw, calc(2.25 * var(--u))); }
-.hero-caption .button-row { justify-content: center; }
 .hero .kicker { font-size: calc(.9 * var(--u)); }
 .hero h1 { font-size: clamp(calc(2.8 * var(--u)), 6vw, calc(4.5 * var(--u))); line-height: 1.05; }
 .hero h1 span { color: var(--gold-deep); }
@@ -341,4 +340,6 @@ a.card:hover .media { transform: scale(1.04); }
 .album-meta { display: block; color: var(--slate); font-size: .9rem; }
 .category-empty { padding: 2.5rem 1rem; border: 1px dashed var(--line-strong); border-radius: var(--radius); color: var(--slate); text-align: center; }
 .album-empty { grid-column: 1 / -1; }
+.album-soon { cursor: default; }
+.cover-picture .media { height: 100%; border-radius: 0; }
 .course-nav-plain { margin-top: 0; padding-top: 0; border-top: 0; }
