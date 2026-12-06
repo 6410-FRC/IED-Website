@@ -64,7 +64,7 @@ photo:
 upcoming: false     # true lists it under "Upcoming trips" instead
 ```
 
-**Add a gallery album.** In `src/content/pages/en/gallery.yml`, fill in `albums:` (an example is in the comment above it). Albums are listed once and shown in both languages. The first four pictures also appear at the bottom of the Home page.
+**Add a gallery album.** In `src/content/pages/en/gallery.yml`, fill in `albums:` (an example is in the comment above it). Albums are listed once and shown in both languages.
 
 ## Publish
 

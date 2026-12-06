@@ -35,5 +35,5 @@
 
 <Header locale={data.locale} page={meta?.page} settings={data.settings} />
 <main id="main">{@render children()}</main>
-<Footer locale={data.locale} page={meta?.page} settings={data.settings} />
+<Footer locale={data.locale} settings={data.settings} />
 <Lightbox locale={data.locale} />

@@ -68,20 +68,3 @@
 		<Media photo={c.trips.photo} label={t.photoSoon} ratio="4 / 3" tone="gray" />
 	</div>
 </section>
-
-<!-- Gallery: only once there are pictures -->
-{#if data.photos.length}
-	<section class="section band-gray" aria-labelledby="gallery-title">
-		<div class="container">
-			<div class="section-title row">
-				<h2 id="gallery-title">{c.gallery.title}</h2>
-				<a class="text-link" href={routeFor(locale, 'gallery')}>{c.gallery.actionLabel}</a>
-			</div>
-			<div class="cards cards-4">
-				{#each data.photos as photo (photo.src)}
-					<Media {photo} label={t.photoSoon} ratio="4 / 3" tone="gray" />
-				{/each}
-			</div>
-		</div>
-	</section>
-{/if}

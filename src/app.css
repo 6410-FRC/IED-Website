@@ -223,7 +223,8 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; text-d
 
 /* Footer: steel grey instead of navy. */
 .site-footer { background: var(--midnight); color: var(--on-dark); padding-block: clamp(3rem, 5vw, 4rem) 1.5rem; border-top: 4px solid var(--gold); }
-.footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1.2fr; gap: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--midnight-line); }
+.footer-grid { display: flex; flex-direction: column; align-items: center; gap: 2rem; padding-bottom: 2rem; border-bottom: 1px solid var(--midnight-line); text-align: center; }
+.footer-brand { display: flex; flex-direction: column; align-items: center; }
 .footer-brand .brand { color: var(--white); }
 .footer-brand .brand-mark { background: var(--white); border-radius: 50%; padding: 5px; width: 3rem; height: 3rem; }
 .footer-brand .brand-num { color: var(--gold); }
@@ -232,7 +233,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; text-d
 .footer-col ul { display: grid; gap: .5rem; }
 .footer-col li, .footer-col a { color: var(--on-steel-muted); font-size: .95rem; text-decoration: none; }
 .footer-col a:hover { color: var(--white); text-decoration: underline; text-underline-offset: 4px; }
-.footer-legal { padding-top: 1.25rem; color: var(--on-steel-muted); font-size: .8rem; }
+.footer-legal { padding-top: 1.25rem; text-align: center; color: var(--on-steel-muted); font-size: .8rem; }
 
 
 /* Midnight grey replaces every grey surface: section bands and photo placeholders. */
@@ -258,7 +259,6 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; text-d
   .site-nav a.active { box-shadow: none; }
   .site-nav .nav-lang { display: inline-flex; align-self: start; margin-top: .75rem; min-height: 2.75rem; padding: 0 1rem; border: 0; border-radius: 6px; background: var(--vegas-gold); color: var(--navy); font-weight: 600; }
   .cards-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 760px) {
   .brand-school { display: none; }
@@ -269,7 +269,6 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; text-d
   .album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem .875rem; }
   .album-name { font-size: 1.1rem; }
   .section-title.row { flex-direction: column; align-items: start; gap: .5rem; }
-  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
   .unit summary { flex-wrap: wrap; gap: .25rem 1rem; }
 }
 @media (max-width: 430px) {

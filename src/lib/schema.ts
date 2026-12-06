@@ -36,8 +36,7 @@ export const pageSchemas = {
 		hero: z.object({ kicker: z.string(), tagline: z.string(), lead: z.string(), photo: imageSchema }),
 		about: z.object({ title: z.string(), body: strings, photo: imageSchema }),
 		units: z.object({ title: z.string(), intro: z.string() }),
-		trips: z.object({ title: z.string(), body: z.string(), actionLabel: z.string(), photo: imageSchema }),
-		gallery: z.object({ title: z.string(), actionLabel: z.string() })
+		trips: z.object({ title: z.string(), body: z.string(), actionLabel: z.string(), photo: imageSchema })
 	}),
 	'field-trips': z.object({
 		title: z.string().min(1), intro: z.string(),

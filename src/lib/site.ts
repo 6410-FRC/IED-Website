@@ -46,7 +46,7 @@ export const ui = {
 		primaryNav: 'Primary navigation', notFound: 'Page not found', backHome: 'Back to the home page',
 		nav: { home: 'Home', 'unit-1': 'Unit 1', 'unit-2': 'Unit 2', 'unit-3': 'Unit 3', 'unit-4': 'Unit 4', 'field-trips': 'Field Trips', gallery: 'Gallery' },
 		unit: { name: 'Unit', of: 'of', overview: 'Overview', topics: 'Topics', projects: 'Student projects' },
-		footer: { explore: 'Explore', contact: 'Contact', room: 'Room' }
+		footer: { contact: 'Contact', room: 'Room' }
 	},
 	es: {
 		language: 'English', menu: 'Menú', close: 'Cerrar', viewPhoto: 'Ver foto', previous: 'Foto anterior', next: 'Foto siguiente', zoomIn: 'Acercar', zoomOut: 'Alejar',
@@ -54,6 +54,6 @@ export const ui = {
 		primaryNav: 'Navegación principal', notFound: 'Página no encontrada', backHome: 'Volver al inicio',
 		nav: { home: 'Inicio', 'unit-1': 'Unidad 1', 'unit-2': 'Unidad 2', 'unit-3': 'Unidad 3', 'unit-4': 'Unidad 4', 'field-trips': 'Excursiones', gallery: 'Galería' },
 		unit: { name: 'Unidad', of: 'de', overview: 'Descripción', topics: 'Temas', projects: 'Proyectos de estudiantes' },
-		footer: { explore: 'Explorar', contact: 'Contacto', room: 'Salón' }
+		footer: { contact: 'Contacto', room: 'Salón' }
 	}
 } as const;
