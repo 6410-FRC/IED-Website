@@ -1,0 +1,4 @@
+title: Galería
+intro: Fotos de la clase y de las excursiones.
+# The albums themselves are listed in src/content/pages/en/gallery.yml.
+albums:

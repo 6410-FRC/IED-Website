@@ -1,0 +1,86 @@
+# EAHS Engineering website
+
+The bilingual (English and Spanish) website for the engineering program at Everett Alvarez High School, built with [SvelteKit](https://svelte.dev/docs/kit) the same way as the WingNuts 6410 site. The whole site is built into plain files; there is no database, no login and no admin page. To change the site, edit the files in this folder.
+
+Pages: Home, Unit 1 to Unit 4, Field Trips and Gallery.
+
+## Run it on your computer
+
+```sh
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173/en/`. The page updates as you save files.
+
+## Change the words on a page
+
+All text lives in `src/content/`. Edit the file, save, and check the page in your browser.
+
+| What | File |
+| --- | --- |
+| Program name, school name, teacher, room and email (footer) | `src/content/settings/site.yml` |
+| Home, Field Trips, Gallery (English) | `src/content/pages/en/*.yml` |
+| The same pages in Spanish | `src/content/pages/es/*.yml` |
+| A unit: its name, overview, topics, subtopics and student projects, in both languages | `src/content/units/*.yml` |
+| Field trips | `src/content/trips/*.yml` |
+
+Menu labels and the "coming soon" notes are in `src/lib/site.ts`.
+
+If a file has a typo or is missing something, `npm run dev` and `npm run build` stop and name the file and the field.
+
+## Common edits
+
+**Add a photo.** Put the picture in `static/images/`, then point to it from the content file. A description (`alt`) is required; add `altEs` for the Spanish description. Until a photo is added, the page shows a "Photo coming soon" block.
+
+```yaml
+photo:
+  src: /images/unit-1.jpg
+  alt: Students sketching a design in their engineering notebooks
+  altEs: Estudiantes dibujando un diseño en sus cuadernos de ingeniería
+```
+
+Every unit, every topic inside a unit, the Home page sections and each field trip can have a `photo`.
+
+**Change a topic or subtopic.** Open the unit's file in `src/content/units/`. Each topic has a `number`, a title and a one-line summary in both languages, and a list of `subtopics`.
+
+**Add a student project.** In the unit's file, fill in `projects:` (an example is in the comment above it). The "Student projects" section appears on that unit's page once there is at least one.
+
+**Add a field trip.** Create `src/content/trips/joby-aviation.yml`:
+
+```yaml
+nameEn: Trip name
+nameEs: Nombre de la excursión
+dateEn: March 2027
+dateEs: marzo de 2027
+location: City, California
+bodyEn: One or two sentences about what students saw and did.
+bodyEs: Una o dos oraciones sobre lo que vieron e hicieron los estudiantes.
+photo:
+  src: /images/trips/trip.jpg
+  alt: Students on the trip
+upcoming: false     # true lists it under "Upcoming trips" instead
+```
+
+**Add a gallery album.** In `src/content/pages/en/gallery.yml`, fill in `albums:` (an example is in the comment above it). Albums are listed once and shown in both languages. The first four pictures also appear at the bottom of the Home page.
+
+## Build
+
+```sh
+npm run check   # looks for mistakes
+npm run build   # builds the site into dist/
+```
+
+The site is not published anywhere yet. `SITE_URL` in `src/lib/site.ts` is a stand-in; set it to the real address once the site has one.
+
+## Where things are
+
+- `src/content/` — all page text and lists
+- `static/` — pictures and other files served as they are
+- `src/routes/` — the pages: `/en/…` and `/es/…`
+- `src/lib/components/` — page sections, header, footer
+- `src/lib/schema.ts` — what each content file must contain
+- `src/lib/site.ts` — site address, page addresses, menu labels
+- `src/app.css` — all styling
+
+Unit and topic names follow PLTW Introduction to Engineering Design. Do not put student or family information in the website.

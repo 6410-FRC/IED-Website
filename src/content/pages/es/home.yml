@@ -1,0 +1,26 @@
+title: Introducción al Diseño de Ingeniería
+description: El programa de ingeniería de Everett Alvarez High School en Salinas, California.
+hero:
+  kicker: Everett Alvarez High School
+  tagline: Introducción al Diseño de Ingeniería en Everett Alvarez High School.
+  lead: Los estudiantes aprenden el proceso de diseño de ingeniería y lo usan para resolver problemas reales. Hacen bocetos, modelan en CAD, imprimen prototipos en 3D, los prueban y los mejoran, de forma individual y en equipo.
+  unitsLabel: Ver las unidades
+  galleryLabel: Galería
+  photo:
+about:
+  title: Sobre el programa
+  body:
+    - La clase sigue PLTW Introduction to Engineering Design, un curso de preparatoria de la ruta PLTW Engineering. Dura todo el año escolar en cuatro unidades, una por trimestre.
+    - Los estudiantes llevan un cuaderno de ingeniería, aprenden bocetos técnicos y modelado 3D, miden con calibradores de carátula, desarman productos para ver cómo funcionan y construyen mecanismos que se mueven.
+  photo:
+units:
+  title: Unidades
+  intro: Las cuatro unidades de PLTW Introduction to Engineering Design, en orden.
+trips:
+  title: Excursiones
+  body: Salidas de la clase para ver la ingeniería fuera del salón.
+  actionLabel: Ver excursiones
+  photo:
+gallery:
+  title: Galería
+  actionLabel: Todas las fotos

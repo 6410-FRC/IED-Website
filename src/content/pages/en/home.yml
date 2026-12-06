@@ -1,0 +1,28 @@
+title: Introduction to Engineering Design
+description: The engineering program at Everett Alvarez High School in Salinas, California.
+hero:
+  kicker: Everett Alvarez High School
+  tagline: Introduction to Engineering Design at Everett Alvarez High School.
+  lead: Students learn the engineering design process and use it to solve real problems. They sketch, model in CAD, 3D print prototypes, test them and improve them, working on their own and in teams.
+  unitsLabel: See the units
+  galleryLabel: Gallery
+  photo:
+    # src: /images/class.jpg
+    # alt: Students working in the engineering classroom
+about:
+  title: About the program
+  body:
+    - The class follows PLTW Introduction to Engineering Design, a high school course in the PLTW Engineering pathway. It runs for the full school year in four units, one per quarter.
+    - Students keep an engineering notebook, learn technical sketching and 3D modeling, measure with dial calipers, take products apart to see how they work, and build mechanisms that move.
+  photo:
+units:
+  title: Units
+  intro: The four units of PLTW Introduction to Engineering Design, taken in order.
+trips:
+  title: Field Trips
+  body: Class trips to see engineering outside the classroom.
+  actionLabel: See field trips
+  photo:
+gallery:
+  title: Gallery
+  actionLabel: All photos

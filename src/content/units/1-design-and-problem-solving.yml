@@ -1,0 +1,112 @@
+# Unit 1. Topics are the PLTW lessons; subtopics are the activities in each lesson.
+number: 1
+nameEn: "Design and Problem Solving"
+nameEs: "Diseño y resolución de problemas"
+lineEn: "The engineering design process, sketching, CAD and statistics."
+lineEs: "El proceso de diseño de ingeniería, bocetos, CAD y estadística."
+overviewEn:
+  - "Students learn the engineering design process and how engineers use models to communicate ideas."
+  - "They practice technical sketching, 3D solid modeling and technical drawing in CAD, statistical analysis and prototyping. The CAD skills built here are used for the rest of the course."
+overviewEs:
+  - "Los estudiantes aprenden el proceso de diseño de ingeniería y cómo los ingenieros usan modelos para comunicar ideas."
+  - "Practican bocetos técnicos, modelado sólido 3D y dibujo técnico en CAD, análisis estadístico y prototipos. Las habilidades de CAD de esta unidad se usan en el resto del curso."
+photo:
+  # src: /images/unit-1.jpg
+  # alt: A few words describing the picture
+topics:
+  - number: "1.1"
+    titleEn: "Design Basics"
+    titleEs: "Fundamentos del diseño"
+    summaryEn: "Teams follow the design process to design, test and improve a carnival game."
+    summaryEs: "Los equipos siguen el proceso de diseño para diseñar, probar y mejorar un juego de feria."
+    photo:
+    subtopics:
+      - number: "1.1.1"
+        titleEn: "Design as Process"
+        titleEs: "El diseño como proceso"
+      - number: "1.1.2"
+        titleEn: "Iterate & Redesign"
+        titleEs: "Iterar y rediseñar"
+      - number: "1.1.3"
+        titleEn: "Concept Sketching"
+        titleEs: "Bocetos de concepto"
+      - number: "1.1.4"
+        titleEn: "Targeting Success Using Data"
+        titleEs: "Apuntar al éxito con datos"
+      - number: "1.1.5"
+        titleEn: "Design a Game"
+        titleEs: "Diseñar un juego"
+  - number: "1.2"
+    titleEn: "Visualization and Solid Modeling"
+    titleEs: "Visualización y modelado sólido"
+    summaryEn: "Spatial visualization and the first 3D models."
+    summaryEs: "Visualización espacial y los primeros modelos 3D."
+    photo:
+    subtopics:
+      - number: "1.2.1"
+        titleEn: "Isometric Sketching"
+        titleEs: "Bocetos isométricos"
+      - number: "1.2.2"
+        titleEn: "3D Solid Modeling & 3D Printing"
+        titleEs: "Modelado sólido 3D e impresión 3D"
+      - number: "1.2.3"
+        titleEn: "Multiview Drawings"
+        titleEs: "Dibujos de vistas múltiples"
+      - number: "1.2.4"
+        titleEn: "Fundamentals of Dimensioning"
+        titleEs: "Fundamentos del acotado"
+      - number: "1.2.5"
+        titleEn: "Sketching, Extrusions, & Revolutions, Oh My!"
+        titleEs: "¡Bocetos, extrusiones y revoluciones!"
+      - number: "1.2.6"
+        titleEn: "Charmed I'm Sure"
+        titleEs: "Encantado, sin duda"
+  - number: "1.3"
+    titleEn: "CAD Fundamentals"
+    titleEs: "Fundamentos de CAD"
+    summaryEn: "Precise measurement and deeper CAD skills."
+    summaryEs: "Medición precisa y más habilidades de CAD."
+    photo:
+    subtopics:
+      - number: "1.3.1"
+        titleEn: "Measure It!"
+        titleEs: "¡Mídelo!"
+      - number: "1.3.2"
+        titleEn: "Making Holes in CAD"
+        titleEs: "Hacer agujeros en CAD"
+      - number: "1.3.3"
+        titleEn: "Constraining a Sketch"
+        titleEs: "Restringir un boceto"
+      - number: "1.3.4"
+        titleEn: "CAD Modeling Skills"
+        titleEs: "Habilidades de modelado en CAD"
+      - number: "1.3.5"
+        titleEn: "Documenting a Design"
+        titleEs: "Documentar un diseño"
+      - number: "1.3.6"
+        titleEn: "Section That!"
+        titleEs: "¡Secciónalo!"
+      - number: "1.3.7"
+        titleEn: "Design a Protective Case"
+        titleEs: "Diseñar un estuche protector"
+  - number: "1.4"
+    titleEn: "Product Improvement"
+    titleEs: "Mejora de productos"
+    summaryEn: "Teams evaluate a consumer product and improve it for the people who use it."
+    summaryEs: "Los equipos evalúan un producto de consumo y lo mejoran para quienes lo usan."
+    photo:
+    subtopics:
+      - number: "1.4.1"
+        titleEn: "Sweet Improvement"
+        titleEs: "Dulce mejora"
+
+# Student projects show on the unit page once they are added.
+# projects:
+#   - titleEn: Carnival game
+#     titleEs: Juego de feria
+#     bodyEn: One or two sentences about the project.
+#     bodyEs: Una o dos oraciones sobre el proyecto.
+#     photo:
+#       src: /images/unit-1/carnival-game.jpg
+#       alt: Students testing their carnival game
+projects:

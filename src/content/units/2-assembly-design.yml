@@ -1,0 +1,106 @@
+# Unit 2. Topics are the PLTW lessons; subtopics are the activities in each lesson.
+number: 2
+nameEn: "Assembly Design"
+nameEs: "Diseño de ensambles"
+lineEn: "Designing products made of many parts."
+lineEs: "Diseño de productos formados por muchas piezas."
+overviewEn:
+  - "Students design systems of components. They reverse engineer products, learn how parts are joined and made to fit, and choose materials."
+  - "They also look at ways to make a product easier and cheaper to manufacture, and build and document CAD assemblies using two methods."
+overviewEs:
+  - "Los estudiantes diseñan sistemas de componentes. Aplican ingeniería inversa a productos, aprenden cómo se unen y ajustan las piezas y eligen materiales."
+  - "También estudian cómo hacer que un producto sea más fácil y barato de fabricar, y construyen y documentan ensambles en CAD con dos métodos."
+photo:
+  # src: /images/unit-2.jpg
+  # alt: A few words describing the picture
+topics:
+  - number: "2.1"
+    titleEn: "Put It Together"
+    titleEs: "Armarlo"
+    summaryEn: "How parts are joined and made to fit."
+    summaryEs: "Cómo se unen y ajustan las piezas."
+    photo:
+    subtopics:
+      - number: "2.1.1"
+        titleEn: "Tolerate This!"
+        titleEs: "¡Tolera esto!"
+      - number: "2.1.2"
+        titleEn: "Hold It Together!"
+        titleEs: "¡Mantenlo unido!"
+      - number: "2.1.3"
+        titleEn: "Putting It Together"
+        titleEs: "Armarlo"
+      - number: "2.1.4"
+        titleEn: "Document the Assembly"
+        titleEs: "Documentar el ensamble"
+      - number: "2.1.5"
+        titleEn: "Redesign a Protective Case"
+        titleEs: "Rediseñar un estuche protector"
+  - number: "2.2"
+    titleEn: "Take It Apart"
+    titleEs: "Desarmarlo"
+    summaryEn: "Reverse engineering a consumer product."
+    summaryEs: "Ingeniería inversa de un producto de consumo."
+    photo:
+    subtopics:
+      - number: "2.2.1"
+        titleEn: "What Is Reverse Engineering?"
+        titleEs: "¿Qué es la ingeniería inversa?"
+      - number: "2.2.2"
+        titleEn: "Visual Analysis"
+        titleEs: "Análisis visual"
+      - number: "2.2.3"
+        titleEn: "Functional Analysis & the Black Box"
+        titleEs: "Análisis funcional y la caja negra"
+      - number: "2.2.4"
+        titleEn: "Structural Analysis & Product Disassembly"
+        titleEs: "Análisis estructural y desarmado del producto"
+      - number: "2.2.5"
+        titleEn: "CAD Design Tools"
+        titleEs: "Herramientas de diseño en CAD"
+      - number: "2.2.6"
+        titleEn: "Top-Down or Bottom-Up?"
+        titleEs: "¿Descendente o ascendente?"
+      - number: "2.2.7"
+        titleEn: "Design for Manufacturability & Assembly"
+        titleEs: "Diseño para manufactura y ensamble"
+      - number: "2.2.8"
+        titleEn: "Design an Integrated Assembly"
+        titleEs: "Diseñar un ensamble integrado"
+  - number: "2.3"
+    titleEn: "A Material World"
+    titleEs: "Un mundo de materiales"
+    summaryEn: "Experiments that show why a material is chosen."
+    summaryEs: "Experimentos que muestran por qué se elige un material."
+    photo:
+    subtopics:
+      - number: "2.3.1"
+        titleEn: "Material Properties"
+        titleEs: "Propiedades de los materiales"
+      - number: "2.3.2"
+        titleEn: "Evaluating Materials"
+        titleEs: "Evaluación de materiales"
+      - number: "2.3.3"
+        titleEn: "CAD Material Appearance & Analysis"
+        titleEs: "Apariencia y análisis de materiales en CAD"
+      - number: "2.3.4"
+        titleEn: "Imagine the Future"
+        titleEs: "Imagina el futuro"
+  - number: "2.4"
+    titleEn: "Fix It"
+    titleEs: "Repararlo"
+    summaryEn: "Teams repair a mechanical device that does not work."
+    summaryEs: "Los equipos reparan un dispositivo mecánico que no funciona."
+    photo:
+    subtopics: []
+
+# Student projects show on the unit page once they are added.
+# projects:
+#   - titleEn: Carnival game
+#     titleEs: Juego de feria
+#     bodyEn: One or two sentences about the project.
+#     bodyEs: Una o dos oraciones sobre el proyecto.
+#     photo:
+#       src: /images/unit-1/carnival-game.jpg
+#       alt: Students testing their carnival game
+projects:

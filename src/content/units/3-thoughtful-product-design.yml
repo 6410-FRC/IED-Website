@@ -1,0 +1,87 @@
+# Unit 3. Topics are the PLTW lessons; subtopics are the activities in each lesson.
+number: 3
+nameEn: "Thoughtful Product Design"
+nameEs: "Diseño consciente de productos"
+lineEn: "Usability, safety and sustainability in design."
+lineEs: "Usabilidad, seguridad y sostenibilidad en el diseño."
+overviewEn:
+  - "Students widen what \"design\" means to include what makes a product appealing, usable, safe and sustainable."
+  - "Topics include product life cycle, sustainability, manufacturability, human-centered design and systems thinking."
+overviewEs:
+  - "Los estudiantes amplían lo que significa \"diseño\" para incluir lo que hace que un producto sea atractivo, fácil de usar, seguro y sostenible."
+  - "Los temas incluyen ciclo de vida del producto, sostenibilidad, manufacturabilidad, diseño centrado en las personas y pensamiento sistémico."
+photo:
+  # src: /images/unit-3.jpg
+  # alt: A few words describing the picture
+topics:
+  - number: "3.1"
+    titleEn: "Responsible Design"
+    titleEs: "Diseño responsable"
+    summaryEn: "Materials, life cycle and sustainability."
+    summaryEs: "Materiales, ciclo de vida y sostenibilidad."
+    photo:
+    subtopics:
+      - number: "3.1.1"
+        titleEn: "Reverse Engineer a Product"
+        titleEs: "Ingeniería inversa de un producto"
+      - number: "3.1.2"
+        titleEn: "Product Life Cycle"
+        titleEs: "Ciclo de vida del producto"
+      - number: "3.1.3"
+        titleEn: "Sustainable Design"
+        titleEs: "Diseño sostenible"
+      - number: "3.1.4"
+        titleEn: "Design Criteria and Constraints"
+        titleEs: "Criterios y restricciones de diseño"
+      - number: "3.1.5"
+        titleEn: "Consider the Impact"
+        titleEs: "Considerar el impacto"
+  - number: "3.2"
+    titleEn: "More Than Parts"
+    titleEs: "Más que piezas"
+    summaryEn: "Designing around the people who use a product."
+    summaryEs: "Diseñar pensando en quienes usan el producto."
+    photo:
+    subtopics:
+      - number: "3.2.1"
+        titleEn: "Human-Centered Design"
+        titleEs: "Diseño centrado en las personas"
+      - number: "3.2.2"
+        titleEn: "Whole-Systems Thinking"
+        titleEs: "Pensamiento de sistemas completos"
+      - number: "3.2.3"
+        titleEn: "Generative Design"
+        titleEs: "Diseño generativo"
+      - number: "3.2.4"
+        titleEn: "When Is \"Good\" Good Enough?"
+        titleEs: "¿Cuándo lo \"bueno\" es suficiente?"
+      - number: "3.2.5"
+        titleEn: "Gadget Design"
+        titleEs: "Diseño de un dispositivo"
+  - number: "3.3"
+    titleEn: "Solve a Problem"
+    titleEs: "Resolver un problema"
+    summaryEn: "Teams act as engineering consultants for a school or community client."
+    summaryEs: "Los equipos actúan como consultores de ingeniería para un cliente de la escuela o la comunidad."
+    photo:
+    subtopics:
+      - number: "3.3.1"
+        titleEn: "Establishing a Team"
+        titleEs: "Formar un equipo"
+      - number: "3.3.2"
+        titleEn: "Project Scheduling"
+        titleEs: "Calendario del proyecto"
+      - number: "3.3.3"
+        titleEn: "The Engineering Consultant"
+        titleEs: "El consultor de ingeniería"
+
+# Student projects show on the unit page once they are added.
+# projects:
+#   - titleEn: Carnival game
+#     titleEs: Juego de feria
+#     bodyEn: One or two sentences about the project.
+#     bodyEs: Una o dos oraciones sobre el proyecto.
+#     photo:
+#       src: /images/unit-1/carnival-game.jpg
+#       alt: Students testing their carnival game
+projects:
