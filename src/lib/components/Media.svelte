@@ -28,13 +28,13 @@
 			data-zoom={image.src} data-alt={alt} data-title={title ?? image.caption ?? ''} data-text={text ?? ''}
 			onclick={(event) => openPicture(event.currentTarget)}
 		>
-			<img class="media" src={image.src} {alt} loading="lazy" decoding="async" style:--ratio={ratio} />
+			<img class={['media', { 'media-contain': image.fit === 'contain' }]} src={image.src} {alt} loading="lazy" decoding="async" style:--ratio={ratio} />
 			<span class="media-zoom" aria-hidden="true">
 				<svg viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" /></svg>
 			</span>
 		</button>
 	{:else}
-		<img class={['media', extra]} src={image.src} {alt} loading="lazy" decoding="async" style:--ratio={ratio} />
+		<img class={['media', extra, { 'media-contain': image.fit === 'contain' }]} src={image.src} {alt} loading="lazy" decoding="async" style:--ratio={ratio} />
 	{/if}
 {/snippet}
 

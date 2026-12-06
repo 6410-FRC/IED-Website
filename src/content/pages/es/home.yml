@@ -3,16 +3,21 @@ description: El programa de ingeniería de Everett Alvarez High School en Salina
 hero:
   kicker: Everett Alvarez High School
   tagline: Introducción al Diseño de Ingeniería en Everett Alvarez High School.
-  lead: Los estudiantes aprenden el proceso de diseño de ingeniería y lo usan para resolver problemas reales. Hacen bocetos, modelan en CAD, imprimen prototipos en 3D, los prueban y los mejoran, de forma individual y en equipo.
+  lead: Los estudiantes aprenden el proceso de diseño de ingeniería y lo usan para resolver problemas reales. Hacen bocetos en sus cuadernos de ingeniería, aprenden a modelar con CAD, imprimen prototipos en 3D, los prueban y los mejoran, trabajando de forma independiente y en equipo.
   unitsLabel: Ver las unidades
   galleryLabel: Galería
   photo:
+    src: /images/engineering-group-photo.jpg
+    alt: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
 about:
   title: Sobre el programa
   body:
-    - La clase sigue PLTW Introduction to Engineering Design, un curso de preparatoria de la ruta PLTW Engineering. Dura todo el año escolar en cuatro unidades, una por trimestre.
-    - Los estudiantes llevan un cuaderno de ingeniería, aprenden bocetos técnicos y modelado 3D, miden con calibradores de carátula, desarman productos para ver cómo funcionan y construyen mecanismos que se mueven.
+    - La clase sigue PLTW Introduction to Engineering Design, un curso de preparatoria de la ruta PLTW Engineering. Dura todo el año escolar en cuatro unidades.
+    - Los estudiantes conocen el proceso de diseño de ingeniería y aplican estándares de matemáticas, ciencias e ingeniería para identificar y diseñar soluciones a una variedad de problemas reales. Trabajan de forma individual y en equipos para desarrollar y documentar soluciones de diseño con cuadernos de ingeniería y software de modelado 3D. ¿Estás listo para diseñar el futuro?
   photo:
+    src: /images/ENG WordMark Dark.png
+    alt: Logotipo de PLTW Engineering
+    fit: contain
 units:
   title: Unidades
   intro: Las cuatro unidades de PLTW Introduction to Engineering Design, en orden.

@@ -7,8 +7,8 @@ hero:
   unitsLabel: See the units
   galleryLabel: Gallery
   photo:
-    src: /images/Engineering Team Picture PNG.png
-    alt: Students working in the engineering classroom
+    src: /images/engineering-group-photo.jpg
+    alt: The engineering class in front of Santa Cruz City Hall
 about:
   title: About the program
   body:
@@ -17,7 +17,8 @@ about:
     - Are you ready to design the future? 
   photo:
     src: /images/ENG WordMark Dark.png
-    alt: Logo
+    alt: PLTW Engineering logo
+    fit: contain
 units:
   title: Units
   intro: The four units of PLTW Introduction to Engineering Design, taken in order.
