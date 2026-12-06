@@ -2,8 +2,12 @@
 number: 3
 nameEn: "Thoughtful Product Design"
 nameEs: "Diseño consciente de productos"
+# Under the title at the top of this unit's page.
 lineEn: "Usability, safety and sustainability in design."
 lineEs: "Usabilidad, seguridad y sostenibilidad en el diseño."
+# On this unit's card on the home page.
+cardEn: "Usability, safety and sustainability in design."
+cardEs: "Usabilidad, seguridad y sostenibilidad en el diseño."
 overviewEn:
   - "Unit 3 introduces students to a broader interpretation of the word design to include universal principles that contribute to successful product design. Students are exposed to design principles (other than the visual design principles presented in Unit 2) that can impact the appeal, usability, safety, and sustainability of a product. Design topics that are introduced or reinforced include product life cycle, sustainability, manufacturability, human-centered design, and systems thinking."
 overviewEs:
