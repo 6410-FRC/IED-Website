@@ -10,6 +10,7 @@ bodyEs: La clase de ingeniería en el Ayuntamiento de Santa Cruz.
 photo:
   src: /images/Snta cruz Trades day.jpg
   alt: Santa Cruz Trades Day 
+  # fit: shrink
   altEs: La clase de ingeniería frente al Ayuntamiento de Santa Cruz
 upcoming: false
 order: 2
