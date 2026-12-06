@@ -35,7 +35,7 @@
 			<h2 id="about-title">{c.about.title}</h2>
 			{#each c.about.body as paragraph}<p>{paragraph}</p>{/each}
 		</div>
-		<Media photo={c.about.photo} label={t.photoSoon} ratio="4 / 3" tone="gray" />
+		<Media photo={c.about.photo} label={t.photoSoon} ratio="4 / 3" tone="gray" class="media-natural" />
 	</div>
 </section>
 
