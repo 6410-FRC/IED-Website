@@ -3,14 +3,18 @@ description: The engineering program at Everett Alvarez High School in Salinas, 
 hero:
   kicker: Everett Alvarez High School
   tagline: Introduction to Engineering Design at Everett Alvarez High School
-  lead: Students learn and apply the engineering design process to solve real-world problems. They sketch ideas in their engineering notebooks, create digital models using computer-aided design (CAD), and 3D print prototypes. Through testing, iteration, and refinement, students improve their designs while working both independently and collaboratively in teams.
+  lead: |
+    Intro to Engineering Design is a program dedicated to preparing students pursuing careers in Engineering and STEM related fields. The  program integrates academic and technical preparation as well as career exploration that emphasizes real world, relevant experiences in engineering technology and design to prepare students for college and career. The academy provides classroom, laboratory and hands-on experiences through A-G approved courses and offers various STEM related field trips and college/university visitations. 
+    
+    Students learn and apply the engineering design process to solve real-world problems. They sketch ideas in their engineering notebooks, create digital models using computer-aided design (CAD), and 3D print prototypes. Through testing, iteration, and refinement, students improve their designs while working both independently and collaboratively in teams.
   photo:
     src: /images/Updated team pic.png
     alt: The engineering class in front of Santa Cruz City Hall
 about:
   title: About the program
   body:
-    - The class follows PLTW Introduction to Engineering Design, a high school course in the PLTW Engineering pathway. It runs for the full school year in four units.
+    - MTROP's mission is to ignite passion and hands-on learning to students in the Salinas Valley. Thanks to MTROP, our school site is able to implement a hands-on, STEM rich course to bring that passion to students.
+     The class follows PLTW Introduction to Engineering Design, a high school course in the PLTW Engineering pathway. It runs for the full school year in four units.
     - Students are introduced to the engineering design process, applying math, science, and engineering standards to identify and design solutions to a variety of real problems. They work both individually and in collaborative teams to develop and document design solutions using engineering notebooks and 3D modeling software.  
     - Are you ready to design the future? 
   photo:

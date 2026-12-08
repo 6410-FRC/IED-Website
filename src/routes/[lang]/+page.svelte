@@ -20,7 +20,7 @@
 	</div>
 	<div class="container hero-caption">
 		<p class="hero-tagline">{c.hero.tagline}</p>
-		<p class="hero-lead">{c.hero.lead}</p>
+		<p class="hero-lead">{#each c.hero.lead.split(/(MTROP)/g) as part}{#if part === 'MTROP'}<a href="https://mtrop.salinasuhsd.org/" target="_blank" rel="noopener noreferrer">{part}</a>{:else}{part}{/if}{/each}</p>
 	</div>
 </section>
 
