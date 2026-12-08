@@ -20,7 +20,7 @@
 	</div>
 	<div class="container hero-caption">
 		<p class="hero-tagline">{c.hero.tagline}</p>
-		<p class="hero-lead">{#each c.hero.lead.split(/(MTROP)/g) as part}{#if part === 'MTROP'}<a href="https://mtrop.salinasuhsd.org/" target="_blank" rel="noopener noreferrer">{part}</a>{:else}{part}{/if}{/each}</p>
+		<p class="hero-lead">{c.hero.lead}</p>
 	</div>
 </section>
 
@@ -29,7 +29,9 @@
 	<div class="container split split-reverse">
 		<div>
 			<h2 id="about-title">{c.about.title}</h2>
-			{#each c.about.body as paragraph}<p>{paragraph}</p>{/each}
+			{#each c.about.body as paragraph}
+  <p>{#each paragraph.split(/(MTROP)/g) as part}{#if part === 'MTROP'}<a href="https://mtrop.salinasuhsd.org/" target="_blank" rel="noopener noreferrer">{part}</a>{:else}{part}{/if}{/each}</p>
+{/each}
 		</div>
 		<Media photo={c.about.photo} label={t.photoSoon} ratio="4 / 3" tone="gray" class="media-natural" />
 	</div>
