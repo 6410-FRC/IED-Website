@@ -20,7 +20,9 @@
 	</div>
 	<div class="container hero-caption">
 		<p class="hero-tagline">{c.hero.tagline}</p>
-		<p class="hero-lead">{c.hero.lead}</p>
+		<p class="hero-lead">{#each c.hero.lead.split(/\b(robotics|robótica)\b/gi) as part}{#if /^(robotics|robótica)$/i.test(part)}<a class="text-link" href="https://wingnuts6410.pages.dev/">{part}</a>{:else}{part}{/if}{/each}</p>
+	
+
 	</div>
 </section>
 
