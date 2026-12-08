@@ -94,6 +94,9 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .brand-name { font-size: calc(1.25 * var(--u)); font-weight: 700; letter-spacing: -.01em; }
 .brand-num { color: var(--gold-deep); font-weight: 600; }
 .brand-school { color: var(--muted); font-size: calc(.72 * var(--u)); font-weight: 500; }
+.site-header .brand-school {
+  transform: translateX(0.15rem);
+}
 .site-nav { display: flex; align-items: center; gap: calc(.25 * var(--u)); }
 .site-nav a { display: inline-flex; align-items: center; min-height: calc(2.5 * var(--u)); padding: 0 calc(.8 * var(--u)); border-radius: 6px; color: var(--slate); font-size: calc(.95 * var(--u)); font-weight: 500; text-decoration: none; white-space: nowrap; transition: color var(--fast), background-color var(--fast); }
 .site-nav a:hover { color: var(--navy); background: var(--gray); }
